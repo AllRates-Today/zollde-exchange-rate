@@ -1,6 +1,6 @@
 {
   "name": "zollde-exchange-rate",
-  "version": "1.3.33",
+  "version": "1.3.34",
   "description": "Official German Customs (Zoll) (Germany) monthly exchange rates — 119 currencies vs EUR, history since 2004. Zero-dependency Node.js/TypeScript client.",
   "keywords": [
     "zollde",
